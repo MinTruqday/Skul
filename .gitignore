@@ -1,0 +1,12 @@
+# Model nặng, không đưa lên git
+backend/models/hf/*
+backend/models/gguf/*
+backend/models/shards/*
+backend/tools/llama.cpp/
+dist/*
+node_modules/
+.DS_Store
+!**/.gitkeep
+.venv/
+frontend/dist/
+graphify-out/

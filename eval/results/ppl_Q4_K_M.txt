@@ -1,0 +1,13 @@
+0.00.503.552 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.503.586 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.505.417 W load: '</s>' is a normal token here, removing it from EOG list
+0.02.306.189 I cmn          init: llama threadpool init, n_threads = 4
+0.02.365.816 I 
+0.02.365.847 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.02.365.854 I perplexity: tokenizing the input ..
+0.02.414.288 I perplexity: tokenization took 48.431 ms
+0.02.414.298 I perplexity: calculating perplexity over 80 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.06.634.752 I perplexity: 4.22 seconds per pass - ETA 1.40 minutes
+[1]60.5685,[2]41.7415,[3]41.1960,[4]46.5309,[5]46.0251,[6]45.3931,[7]45.7144,[8]43.5108,[9]40.8741,[10]38.2375,[11]35.1940,[12]34.4988,[13]34.9060,[14]35.0983,[15]34.4980,[16]36.2527,[17]36.9968,[18]38.6104,[19]37.9851,[20]39.1973,[21]39.3181,[22]39.2495,[23]39.8442,[24]39.1299,[25]39.2714,[26]40.0412,[27]40.2618,[28]40.1506,[29]39.1907,[30]39.2826,[31]38.9785,[32]38.9631,[33]39.2944,[34]39.9437,[35]40.6820,[36]40.1336,[37]40.8988,[38]40.6860,[39]40.5585,[40]40.4808,[41]40.6992,[42]40.6710,[43]40.3491,[44]39.9935,[45]40.5003,[46]40.2222,[47]40.7810,[48]40.4873,[49]39.8453,[50]39.8129,[51]39.9029,[52]40.0974,[53]40.2305,[54]40.4123,[55]41.1323,[56]41.7822,[57]42.0835,[58]42.2465,[59]42.6663,[60]42.6370,[61]42.8982,[62]42.9936,[63]43.3261,[64]43.6530,[65]43.8043,[66]44.5706,[67]45.3189,[68]45.7544,[69]46.2988,[70]47.2547,[71]47.9800,[72]48.5742,[73]49.2435,[74]49.7157,[75]50.3980,[76]50.9351,[77]51.7764,[78]52.4570,[79]52.9972,[80]53.8204,
+19.03.491.208 I Final estimate: PPL = 53.8204 +/- 1.89549
+

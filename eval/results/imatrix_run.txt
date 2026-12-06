@@ -1,0 +1,20 @@
+0.00.573.109 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.573.142 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.575.064 W load: '</s>' is a normal token here, removing it from EOG list
+0.00.922.954 I cmn          init: llama threadpool init, n_threads = 4
+0.00.923.029 I 
+0.00.923.064 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.00.923.065 I compute_imatrix: tokenizing the input ..
+0.00.963.801 I compute_imatrix: tokenization took 40.728 ms
+0.00.963.812 I compute_imatrix: computing over 68 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.09.244.537 I compute_imatrix: 8.28 seconds per pass - ETA 2.33 minutes
+[1]24.3595,[2]31.0190,[3]34.0550,[4]38.9746,[5]37.1308,[6]38.5671,[7]39.7619,[8]40.0819,
+[9]38.4541,[10]39.3081,[11]36.5058,[12]35.2606,[13]35.6221,[14]36.4866,[15]36.5826,[16]38.4570,
+[17]40.3502,[18]40.2757,[19]41.3124,[20]41.7593,[21]41.4134,[22]41.2744,[23]40.3594,[24]40.9442,[25]41.0617,[26]40.8279,[27]41.0076,[28]41.0325,
+[29]42.0396,[30]44.9220,[31]46.7051,[32]48.6208,[33]50.3722,[34]52.0372,[35]55.0401,[36]57.1679,
+[37]59.6840,[38]59.9104,[39]58.8766,[40]59.8452,[41]58.3457,[42]58.8499,[43]58.3409,[44]58.0107,[45]59.0757,[46]57.2463,[47]55.5173,[48]54.8283,
+[49]55.6178,[50]55.0814,[51]55.7296,[52]55.3308,[53]55.1311,[54]54.8262,[55]54.4364,[56]54.1803,
+[57]54.2961,[58]53.8757,[59]52.5799,[60]52.5948,[61]52.0623,[62]52.0726,[63]51.6864,[64]51.7466,[65]52.1217,[66]51.8612,[67]51.3050,[68]50.9155,
+Final estimate: PPL = 50.9155 +/- 1.91633
+
+
